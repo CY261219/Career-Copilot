@@ -1,0 +1,14 @@
+
+> tmp_app@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1724ms
+ ○ Compiling / ...
+ ✓ Compiled / in 14s (1915 modules)
+ GET / 200 in 15508ms
+ ✓ Compiled in 1755ms (934 modules)
